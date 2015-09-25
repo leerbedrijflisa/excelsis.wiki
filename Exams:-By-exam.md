@@ -9,17 +9,16 @@ TBD.
 **Result**
 ```
 {
-    "id": (int), //1
-    "name": (string), //Spreken
-    "subject": (string), //Nederlands
-    "cohort": (string), //2015
-    "organization": (string) //Da Vinci College
+    "id": 1,
+    "name": "Spreken",
+    "subject": "Nederlands",
+    "cohort": "2015",
+    "organization": "Da Vinci College"
     "questions": [
     {
-        "id": (int), //1
-        "description": (string), //De examen kandidaat leest niet voor.
-        "rating": (int), // 1(goed), 2(voldoende), 3(onvoldoende)
-        "examId": (int) //1
+        "id": 1,
+        "description": "De examen kandidaat leest niet voor.",
+        "rating": "voldoende"
     },
     …
 }
@@ -34,6 +33,5 @@ TBD.
 * `Questions -> Id` is the primarykey of the exam, this is always identical.
 * `Questions -> Description` is the question that you would see on a paper.
 * `Questions -> Rating` defines whether it a good, adequate or inadequate answer value.
-* `Questions -> ExamId` defines the link between the exam and the questions.
 
 
