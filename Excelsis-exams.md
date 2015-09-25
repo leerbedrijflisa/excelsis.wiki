@@ -1,5 +1,3 @@
-# Excelsis exams
-
 `GET /exams`
 
 Retrieves a list of all exams.
