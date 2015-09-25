@@ -1,4 +1,4 @@
-Welcome to the excelsis wiki!
+Welcome to the Excelsis API Documentation!
 
 ### API
 
