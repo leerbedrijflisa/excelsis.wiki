@@ -9,11 +9,11 @@ None.
 **Result**
 ```
 {
-    "id": (int), //1
-    "name": (string), //Spreken
-    "subject": (string), //Nederlands
-    "cohort": (string), //2015
-    "organization": (string) //Da Vinci College
+    "id": 1,
+    "name": "Spreken",
+    "subject": "Nederlands",
+    "cohort": "2015",
+    "organization": "Da Vinci College"
 }
 ```
 
