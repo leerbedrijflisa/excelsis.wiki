@@ -8,13 +8,13 @@ Retrieves a list of all exams.
 TBD
 
 **Result**
-`{`
-`"id": (int), //1`
-`"name": (string), //Spreken`
-`"subject": (string), //Nederlands`
-`"cohort": (string), //2015`
-`"organization": (string) //Da Vinci College`
-`}`
+```{
+"id": (int), //1
+"name": (string), //Spreken
+"subject": (string), //Nederlands
+"cohort": (string), //2015
+"organization": (string) //Da Vinci College
+}```
 
 * `Id` Is the primarykey of the exam, this is always identical.
 * `Name` Is the name of the exam, it gives the information what type of exam it is. 
