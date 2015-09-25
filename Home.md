@@ -1,7 +1,7 @@
 Welcome to the Excelsis API Documentation!
 
-### API
+EXAMS
+***
+* GET [/exams/](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-All)
 
-GET [/exams/](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-All)
-
-GET [/exams/{examId}](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-By-exam)
+* GET [/exams/{examId}](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-By-exam)
