@@ -3,7 +3,7 @@
 Retrieves a list of all exams.
 
 **Parameters**
-TBD
+None.
 
 **Result**
 ```
