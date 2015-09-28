@@ -1,4 +1,4 @@
-`GET /assessments/`
+`GET /assessments/{assessmentId}`
 
 Retrieves a list of all assessments.
 
