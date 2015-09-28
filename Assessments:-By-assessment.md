@@ -4,7 +4,7 @@ Retrieves an assessment with a list of all criteria belonging to the specific as
 
 **Parameters**
 
-None.
+TBD.
 
 **Result**
 ```
