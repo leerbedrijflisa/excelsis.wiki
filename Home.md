@@ -4,4 +4,12 @@ EXAMS
 ***
 * GET [/exams/](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-All)
 
-* GET [/exams/{examId}](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-By-exam)
+* GET [/exams/{subject}/{name}/{cohort}](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-By-exam)
+
+ASSESSMENTS
+***
+* GET [/assessments/](https://github.com/leerbedrijflisa/excelsis/wiki/Assessments:-All)
+
+* GET [/assessments/{assessmentId}](https://github.com/leerbedrijflisa/excelsis/wiki/Assessments:-By-assessment)
+
+* POST [/assessments/{assessmentId}](https://github.com/leerbedrijflisa/excelsis/wiki/Assessments:-New-assessment)
