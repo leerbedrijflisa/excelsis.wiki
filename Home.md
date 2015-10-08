@@ -6,6 +6,7 @@ EXAMS
 
 * GET [/exams/{subject}/{name}/{cohort}](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-By-exam)
 
+
 ASSESSMENTS
 ***
 * GET [/assessments/](https://github.com/leerbedrijflisa/excelsis/wiki/Assessments:-All)
