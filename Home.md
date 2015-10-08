@@ -1,13 +1,13 @@
 Welcome to the Excelsis API Documentation!
 
-EXAMS
+### EXAMS
 ***
 * GET [/exams/](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-All)
 
 * GET [/exams/{subject}/{name}/{cohort}](https://github.com/leerbedrijflisa/excelsis/wiki/Exams:-By-exam)
 
 
-ASSESSMENTS
+### ASSESSMENTS
 ***
 * GET [/assessments/](https://github.com/leerbedrijflisa/excelsis/wiki/Assessments:-All)
 
