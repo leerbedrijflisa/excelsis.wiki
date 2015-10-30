@@ -14,3 +14,18 @@ Welcome to the Excelsis API Documentation!
 * GET [/assessments/{assessmentId}](https://github.com/leerbedrijflisa/excelsis/wiki/Assessments:-By-assessment)
 
 * POST [/assessments/{assessmentId}](https://github.com/leerbedrijflisa/excelsis/wiki/Assessments:-New-assessment)
+
+### ASSESSORS
+***
+* GET [/assessors/]
+* GET [/assessors/{id}]
+
+### STUDENTS
+***
+* GET [/students/]
+* GET [/students/{id}]
+
+### SUBJECTS
+***
+* GET [/subjects/]
+* GET [/subjects/{name}]
