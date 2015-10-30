@@ -1,4 +1,4 @@
-`GET /assessments/{assessment}`
+`GET /assessor/{assessor}`
 
 Retrieves an assessor with a list of all subjects belonging to the specific assessor.
 
