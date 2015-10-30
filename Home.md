@@ -22,7 +22,7 @@ Welcome to the Excelsis API Documentation!
 
 ### STUDENTS
 ***
-* GET [/students/]
+* GET [/students/](https://github.com/leerbedrijflisa/excelsis/wiki/Students:-All)
 * GET [/students/{Id}]
 
 ### SUBJECTS
