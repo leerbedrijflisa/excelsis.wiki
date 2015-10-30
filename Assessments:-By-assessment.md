@@ -9,19 +9,17 @@ TBD.
 **Result**
 ```
 {
-    "id": 1,
-    "examId": 2,
-    "teacherId": 16,
-    "Examinee": "Jim",
-    "Criteria": [
-    {
-        "id": 1,
-        "question": "Hier komt de vraag te staan.",
-        "assessmentId": 1,
-        "Rating": "goed",
-        "answer": null,
-        "criteriumBoxes": null       
-    }]
+  "id": 3,
+  "username": "joostronkesagerbeek",
+  "subjects": [
+  {
+    "id": 2,
+    "name": "Applicatieontwikkelaar"
+  },
+  {
+    "id": 3,
+    "name": "Engels"
+  }]
 }
 ```
 
