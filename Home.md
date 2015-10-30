@@ -27,5 +27,5 @@ Welcome to the Excelsis API Documentation!
 
 ### SUBJECTS
 ***
-* GET [/subjects/]
+* GET [/subjects/](https://github.com/leerbedrijflisa/excelsis/wiki/Subjects:-All)
 * GET [/subjects/{name}]
