@@ -18,12 +18,12 @@ Welcome to the Excelsis API Documentation!
 ### ASSESSORS
 ***
 * GET [/assessors/]
-* GET [/assessors/{id}]
+* GET [/assessors/{Id}]
 
 ### STUDENTS
 ***
 * GET [/students/]
-* GET [/students/{id}]
+* GET [/students/{Id}]
 
 ### SUBJECTS
 ***
