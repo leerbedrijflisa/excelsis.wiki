@@ -9,7 +9,7 @@ None.
 **Result**
 ```
 {
-  "id": 3,
-  "username": "joostronkesagerbeek"
+    "id": 3,
+    "username": "joostronkesagerbeek"
 },
 ```
