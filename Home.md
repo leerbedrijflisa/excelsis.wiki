@@ -17,7 +17,7 @@ Welcome to the Excelsis API Documentation!
 
 ### ASSESSORS
 ***
-* GET [/assessors/]
+* GET [/assessors/](https://github.com/leerbedrijflisa/excelsis/wiki/Assessors:-All)
 * GET [/assessors/{Id}]
 
 ### STUDENTS
