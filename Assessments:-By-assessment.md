@@ -10,17 +10,41 @@ TBD.
 ```
 {
     "id": 1,
-    "examId": 2,
-    "teacherId": 16,
-    "Examinee": "Jim",
-    "Criteria": [
+    "student": 
     {
         "id": 1,
-        "question": "Hier komt de vraag te staan.",
-        "assessmentId": 1,
-        "Rating": "goed",
-        "answer": null,
-        "criteriumBoxes": null       
+        "name": "Arthur ",
+        "number": "99010896"
+    },
+    "assessors": [
+    {
+        "username": "joostronkesagerbeek"
+    }],
+    "assessed": 
+    {
+        "date": "30/10/2015",
+        "time": "10:10"
+    },
+    "exam": 
+    {
+        "id": 1,
+        "name": "Spreken",
+        "subject": "Nederlands",
+        "cohort": "2015"
+    },
+    "observations": [
+    {
+        "id": 1,
+        "criterium": 
+        {
+            "id": 1,
+            "order": 1,
+            "description": "De kandidaat doet wat van hem verwacht wordt.",
+            "value": "V",
+            "examId": 1
+        },
+        "result": "",
+        "marks": [""]
     }]
 }
 ```
